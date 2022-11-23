@@ -40,3 +40,4 @@ _Nouns_: bygningsadministrationssystem, bygninger, sensorer, aktuatorer, systeme
 http://bitly.ws/x2TB
 
 **Klasse diagram**
+https://drive.google.com/file/d/1ILfTGmCOCLItH5g4FrX7JGm0JphGT230/view?usp=sharing
