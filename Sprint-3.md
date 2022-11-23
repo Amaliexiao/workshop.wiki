@@ -1,0 +1,2 @@
+**Forskelle på UML diagrammer**
+
