@@ -37,5 +37,6 @@ _Nouns_: bygningsadministrationssystem, bygninger, sensorer, aktuatorer, systeme
 
 **CRC kort**
 
+http://bitly.ws/x2TB
 
 **Klasse diagram**
